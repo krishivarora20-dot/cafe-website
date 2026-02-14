@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f7f3ef;
+  color: #3e2c1c;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background-color: #3e2c1c;
+}
+
+.navbar h1 {
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #d6bfa8;
+}
+
+.card {
+  background: #fff;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #3e2c1c;
+  color: white;
+}
